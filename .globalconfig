@@ -1,0 +1,5 @@
+is_global = true
+
+# Unused using lines (IDE0005) are found by dotnet format in scripts/check.sh. The build can only check them
+# together with XML docs, which this repo does not have.
+dotnet_diagnostic.EnableGenerateDocumentationFile.severity = none

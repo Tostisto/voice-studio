@@ -1,0 +1,30 @@
+bin/
+obj/
+.DS_Store
+*.user
+.vs/
+.idea/
+TestResults/
+artifacts/
+.impeccable/
+# Downloaded models and generated audio
+models/
+out/
+*.onnx
+*.wav
+*.voice
+# Saved projects
+/data/
+# The web pages
+node_modules/
+/web/*/dist/
+.env
+# Notes for coding agents and working plans
+CLAUDE.md
+AGENTS.md
+.claude/
+PRODUCT.md
+/trainer/docs/*-plan.md
+# Pages from before web/
+/ui/
+/lab-ui/
