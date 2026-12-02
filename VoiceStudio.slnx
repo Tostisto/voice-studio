@@ -1,6 +1,8 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/VoiceStudio.Domain/VoiceStudio.Domain.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/VoiceStudio.Domain.Tests/VoiceStudio.Domain.Tests.csproj" />
   </Folder>
 </Solution>

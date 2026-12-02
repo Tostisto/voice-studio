@@ -1,0 +1,323 @@
+{
+  "numbers": {
+    "nominative": {
+      "belowTwenty": [
+        "nula", "jedna", "dva", "tři", "čtyři", "pět", "šest", "sedm", "osm", "devět", "deset", "jedenáct",
+        "dvanáct", "třináct", "čtrnáct", "patnáct", "šestnáct", "sedmnáct", "osmnáct", "devatenáct"
+      ],
+      "tens": ["dvacet", "třicet", "čtyřicet", "padesát", "šedesát", "sedmdesát", "osmdesát", "devadesát"],
+      "hundreds": ["sto", "dvě stě", "tři sta", "čtyři sta", "pět set", "šest set", "sedm set", "osm set", "devět set"]
+    },
+    "oblique": {
+      "fiveToNineteen": [
+        "pěti", "šesti", "sedmi", "osmi", "devíti", "deseti", "jedenácti", "dvanácti", "třinácti", "čtrnácti",
+        "patnácti", "šestnácti", "sedmnácti", "osmnácti", "devatenácti"
+      ],
+      "tens": ["dvaceti", "třiceti", "čtyřiceti", "padesáti", "šedesáti", "sedmdesáti", "osmdesáti", "devadesáti"],
+      "cases": {
+        "genitive": {
+          "zero": "nuly",
+          "oneFeminine": "jedné",
+          "oneToFour": ["jednoho", "dvou", "tří", "čtyř"],
+          "hundred": { "one": "sta", "many": "set" },
+          "thousand": { "one": "tisíce", "many": "tisíc" },
+          "million": { "one": "milionu", "many": "milionů" },
+          "whole": { "one": "celé", "many": "celých" }
+        },
+        "dative": {
+          "zero": "nule",
+          "oneFeminine": "jedné",
+          "oneToFour": ["jednomu", "dvěma", "třem", "čtyřem"],
+          "hundred": { "one": "sto", "many": "stům" },
+          "thousand": { "one": "tisíci", "many": "tisícům" },
+          "million": { "one": "milionu", "many": "milionům" },
+          "whole": { "one": "celé", "many": "celým" }
+        },
+        "locative": {
+          "zero": "nule",
+          "oneFeminine": "jedné",
+          "oneToFour": ["jednom", "dvou", "třech", "čtyřech"],
+          "hundred": { "one": "sto", "many": "stech" },
+          "thousand": { "one": "tisíci", "many": "tisících" },
+          "million": { "one": "milionu", "many": "milionech" },
+          "whole": { "one": "celé", "many": "celých" }
+        },
+        "instrumental": {
+          "zero": "nulou",
+          "oneFeminine": "jednou",
+          "oneToFour": ["jedním", "dvěma", "třemi", "čtyřmi"],
+          "hundred": { "one": "sto", "many": "sty" },
+          "thousand": { "one": "tisícem", "many": "tisíci" },
+          "million": { "one": "milionem", "many": "miliony" },
+          "whole": { "one": "celou", "many": "celými" }
+        }
+      }
+    },
+    "oneMasculine": "jeden",
+    "oneNeuter": "jedno",
+    "twoFeminine": "dvě",
+    "thousand": { "one": "tisíc", "few": "tisíce", "many": "tisíc" },
+    "million": { "one": "milion", "few": "miliony", "many": "milionů" },
+    "whole": { "one": "celá", "few": "celé", "many": "celých" },
+    "rangeJoiner": "až",
+    "pairJoiner": "a",
+    "otherJoiners": ["nebo", "či"]
+  },
+  "units": {
+    "Kč": {
+      "gender": "feminine", "one": "koruna", "few": "koruny", "many": "korun",
+      "fraction": "koruny", "isCurrency": true,
+      "dative": { "one": "koruně", "many": "korunám" },
+      "locative": { "one": "koruně", "many": "korunách" },
+      "instrumental": { "one": "korunou", "many": "korunami" }
+    },
+    "%": {
+      "gender": "neuter", "one": "procento", "few": "procenta", "many": "procent",
+      "fraction": "procenta", "isPercentage": true,
+      "dative": { "one": "procentu", "many": "procentům" },
+      "locative": { "one": "procentu", "many": "procentech" },
+      "instrumental": { "one": "procentem", "many": "procenty" }
+    },
+    "km": {
+      "gender": "masculine", "one": "kilometr", "few": "kilometry", "many": "kilometrů",
+      "fraction": "kilometru",
+      "dative": { "one": "kilometru", "many": "kilometrům" },
+      "locative": { "one": "kilometru", "many": "kilometrech" },
+      "instrumental": { "one": "kilometrem", "many": "kilometry" }
+    },
+    "m": {
+      "gender": "masculine", "one": "metr", "few": "metry", "many": "metrů",
+      "fraction": "metru",
+      "dative": { "one": "metru", "many": "metrům" },
+      "locative": { "one": "metru", "many": "metrech" },
+      "instrumental": { "one": "metrem", "many": "metry" }
+    },
+    "cm": {
+      "gender": "masculine", "one": "centimetr", "few": "centimetry", "many": "centimetrů",
+      "fraction": "centimetru",
+      "dative": { "one": "centimetru", "many": "centimetrům" },
+      "locative": { "one": "centimetru", "many": "centimetrech" },
+      "instrumental": { "one": "centimetrem", "many": "centimetry" }
+    },
+    "kg": {
+      "gender": "masculine", "one": "kilogram", "few": "kilogramy", "many": "kilogramů",
+      "fraction": "kilogramu",
+      "dative": { "one": "kilogramu", "many": "kilogramům" },
+      "locative": { "one": "kilogramu", "many": "kilogramech" },
+      "instrumental": { "one": "kilogramem", "many": "kilogramy" }
+    },
+    "°C": {
+      "gender": "masculine", "one": "stupeň Celsia", "few": "stupně Celsia", "many": "stupňů Celsia",
+      "fraction": "stupně Celsia",
+      "dative": { "one": "stupni Celsia", "many": "stupňům Celsia" },
+      "locative": { "one": "stupni Celsia", "many": "stupních Celsia" },
+      "instrumental": { "one": "stupněm Celsia", "many": "stupni Celsia" }
+    },
+    "min": {
+      "gender": "feminine", "one": "minuta", "few": "minuty", "many": "minut",
+      "fraction": "minuty",
+      "dative": { "one": "minutě", "many": "minutám" },
+      "locative": { "one": "minutě", "many": "minutách" },
+      "instrumental": { "one": "minutou", "many": "minutami" }
+    },
+    "h": {
+      "gender": "feminine", "one": "hodina", "few": "hodiny", "many": "hodin",
+      "fraction": "hodiny"
+    },
+    "km/h": {
+      "gender": "masculine", "one": "kilometr za hodinu", "few": "kilometry za hodinu", "many": "kilometrů za hodinu",
+      "fraction": "kilometru za hodinu",
+      "dative": { "one": "kilometru za hodinu", "many": "kilometrům za hodinu" },
+      "locative": { "one": "kilometru za hodinu", "many": "kilometrech za hodinu" },
+      "instrumental": { "one": "kilometrem za hodinu", "many": "kilometry za hodinu" }
+    }
+  },
+  "dates": {
+    "days": [
+      "prvního", "druhého", "třetího", "čtvrtého", "pátého", "šestého", "sedmého", "osmého", "devátého",
+      "desátého", "jedenáctého", "dvanáctého", "třináctého", "čtrnáctého", "patnáctého", "šestnáctého",
+      "sedmnáctého", "osmnáctého", "devatenáctého"
+    ],
+    "twentieth": "dvacátého",
+    "thirtieth": "třicátého",
+    "months": [
+      "ledna", "února", "března", "dubna", "května", "června", "července", "srpna", "září", "října",
+      "listopadu", "prosince"
+    ]
+  },
+  "times": {
+    "hourUnit": "h",
+    "writtenOut": ["hodiny", "hodin"],
+    "shortened": ["hod.", "hod", "h"]
+  },
+  "abbreviations": {
+    "words": {
+      "apod.": "a podobně",
+      "atd.": "a tak dále",
+      "mj.": "mimo jiné",
+      "např.": "například",
+      "popř.": "popřípadě",
+      "resp.": "respektive",
+      "tj.": "to jest"
+    },
+    "beforeNumber": { "č.": "číslo", "str.": "strana" },
+    "mayEndSentence": ["atd.", "apod."],
+    "neverEndSentence": [
+      "bc.", "cca.", "čl.", "doc.", "dr.", "ing.", "judr.", "kap.", "max.", "mgr.", "mil.", "mld.", "mudr.",
+      "mvdr.", "nám.", "obr.", "odst.", "p.", "phdr.", "prof.", "příp.", "r.", "rndr.", "sv.", "tab.",
+      "tel.", "tis.", "tř.", "tzn.", "tzv.", "ul.", "zejm."
+    ],
+    "onlyAtPhraseStart": ["str."],
+    "phraseStarters": ["viz"]
+  },
+  "context": {
+    "prepositions": [
+      {
+        "case": "genitive",
+        "words": [
+          "bez", "blízko", "během", "do", "kolem", "kromě", "namísto", "od", "ode", "ohledně", "okolo", "poblíž",
+          "podle", "pomocí", "prostřednictvím", "u", "uprostřed", "vedle", "včetně", "z", "ze"
+        ],
+        "readsUnits": true,
+        "readsAnyNumber": true
+      },
+      { "case": "genitive", "words": ["místo"], "onlyAtPhraseStart": true },
+      {
+        "case": "dative",
+        "words": ["díky", "k", "ke", "ku", "kvůli", "naproti", "navzdory", "oproti", "vůči"],
+        "readsUnits": true
+      },
+      { "case": "dative", "words": ["proti"], "readsUnits": true, "unclearAfterComma": true },
+      { "case": "locative", "words": ["při"], "readsUnits": true },
+      { "case": "locative", "words": ["na", "o", "po", "v", "ve"] },
+      { "case": "instrumental", "words": ["s"], "readsUnits": true, "nounEndings": ["y", "i"] },
+      {
+        "case": "instrumental",
+        "words": ["před", "přede"],
+        "readsUnits": true,
+        "nouns": ["roky", "dny", "týdny"]
+      },
+      { "case": "instrumental", "words": ["mezi"], "readsUnitPairs": true, "nouns": ["roky", "dny", "týdny"] },
+      { "case": "instrumental", "words": ["nad", "pod", "za"] },
+      { "case": "instrumental", "words": ["se"], "unclearNouns": ["muži", "lety"] }
+    ],
+    "unclearBeforeUnits": ["mezi", "místo", "po", "se", "v", "ve"],
+    "vocalizedBefore": {
+      "k": ["dvěma", "třem", "čtyřem", "sto"],
+      "s": [
+        "dvěma", "dvanácti", "dvaceti", "třemi", "třinácti", "třiceti", "čtyřmi", "čtrnácti", "čtyřiceti", "sto",
+        "sedmi", "sedmnácti", "sedmdesáti", "šesti", "šestnácti", "šedesáti"
+      ],
+      "v": [
+        "dvou", "dvanácti", "dvaceti", "třech", "třinácti", "třiceti", "čtyřech", "čtrnácti", "čtyřiceti", "sto"
+      ]
+    },
+    "hourWords": ["v", "ve"],
+    "fillers": ["asi", "až", "cca", "přibližně", "zhruba"],
+    "fillerEndings": ["ích", "ých", "ech", "ěch"],
+    "adjectiveEndings": ["ích", "ých", "ím", "ým", "ími", "ými"],
+    "determinerEndings": ["ech", "ěch", "emi", "ěmi"],
+    "afterAmount": {
+      "endings": [
+        "ému", "ém", "ím", "ým", "ou", "em", "ími", "ými", "dlouhé", "vysoké", "široké", "hluboké", "těžké", "vzdálené",
+        "staré"
+      ],
+      "stems": ["star", "dlouh", "vysok", "širok", "hlubok", "těžk", "vzdálen"],
+      "percentageEndings": {
+        "dative": ["ě", "i", "u", "ře", "ze", "ní", "ší", "ám", "ům"],
+        "locative": ["ě", "i", "u", "ře", "ze", "ní", "ší", "ách", "ech"],
+        "instrumental": ["stí", "cí", "ní", "ší", "mi"]
+      },
+      "otherWords": [
+        "jsem", "sem", "během", "kolem", "celkem", "jsou", "budou", "mohou", "mezi", "oproti", "proti", "při",
+        "loni", "ani", "ještě"
+      ]
+    },
+    "labels": [
+      "číslo", "čísle", "čísla", "strana", "straně", "verze", "verzi", "verzí", "bod", "bodu", "bodě",
+      "kapitola", "kapitole", "kapitoly", "kapitolu", "oddíl", "oddílu", "odstavec", "odstavce",
+      "odstavci", "článek", "článku", "sekce", "sekci"
+    ],
+    "calendarWords": [
+      "rok", "roku", "roce", "rokem", "leden", "ledna", "lednu", "únor", "února", "únoru", "březen",
+      "března", "březnu", "duben", "dubna", "dubnu", "květen", "května", "květnu", "červen", "června",
+      "červnu", "červenec", "července", "červenci", "srpen", "srpna", "srpnu", "září", "říjen", "října",
+      "říjnu", "listopad", "listopadu", "prosinec", "prosince", "prosinci"
+    ],
+    "obliqueEndings": ["ám", "ím", "ým", "ům", "em", "ách", "ech", "ěch", "ích", "ých", "mi", "ama", "y", "i"]
+  },
+  "nouns": {
+    "withOne": {
+      "jeden": [
+        "rok", "den", "týden", "měsíc", "kus", "lístek", "dům", "stůl", "krok", "díl", "metr", "kilometr",
+        "stupeň", "muž", "pes", "hrad", "strom", "telefon"
+      ],
+      "jednoho": ["dne", "týdne"],
+      "jednom": ["roce", "domě", "případě", "bytě", "autě", "městě", "místě"],
+      "jedním": [
+        "rokem", "dnem", "týdnem", "měsícem", "kusem", "lístkem", "domem", "stolem", "krokem", "dílem", "metrem",
+        "kilometrem", "stupněm", "mužem", "psem", "hradem", "stromem", "telefonem", "člověkem", "případem", "autem",
+        "eurem", "procentem", "slovem", "místem", "oknem", "městem", "dítětem", "pivem", "vejcem"
+      ],
+      "jedna": [
+        "koruna", "hodina", "minuta", "sekunda", "vteřina", "žena", "dcera", "sestra", "kniha", "stránka",
+        "věc", "noc", "vstupenka", "osoba"
+      ],
+      "jednu": [
+        "korunu", "hodinu", "minutu", "sekundu", "vteřinu", "ženu", "dceru", "sestru", "knihu", "stránku",
+        "vstupenku", "osobu"
+      ],
+      "jedné": [
+        "koruny", "hodiny", "minuty", "sekundy", "vteřiny", "ženy", "dcery", "sestry", "knihy", "stránky",
+        "vstupenky", "osoby", "koruně", "hodině", "minutě", "sekundě", "vteřině", "ženě", "dceři", "sestře", "knize",
+        "stránce", "vstupence", "osobě", "věci", "noci"
+      ],
+      "jednou": [
+        "korunou", "hodinou", "minutou", "sekundou", "vteřinou", "ženou", "dcerou", "sestrou", "knihou", "stránkou",
+        "vstupenkou", "osobou"
+      ],
+      "jedno": ["auto", "euro", "slovo", "místo", "okno", "město", "dítě", "pivo", "vejce"]
+    },
+    "withTwo": {
+      "dva": [
+        "roky", "dny", "týdny", "měsíce", "kusy", "lístky", "domy", "stoly", "kroky", "díly", "metry",
+        "kilometry", "stupně", "muži", "psi", "psy", "hrady", "stromy", "telefony"
+      ],
+      "dvě": [
+        "koruny", "hodiny", "minuty", "sekundy", "vteřiny", "ženy", "dcery", "sestry", "knihy", "stránky",
+        "věci", "noci", "vstupenky", "osoby", "auta", "eura", "slova", "místa", "okna", "města", "piva",
+        "vejce", "děti"
+      ]
+    },
+    "genitivePlurals": [
+      "korun", "eur", "lidí", "let", "dní", "hodin", "minut", "sekund", "vteřin", "žen", "dětí", "osob",
+      "obyvatel", "míst", "slov", "stran", "stránek", "knih", "aut", "domácností", "firem", "procent",
+      "tun", "vstupenek"
+    ],
+    "genitivePluralEnding": "ů",
+    "obliquePlurals": {
+      "dative": {
+        "endings": ["ům"],
+        "words": [
+          "lidem", "dětem", "korunám", "hodinám", "minutám", "sekundám", "vteřinám", "ženám", "osobám", "knihám",
+          "stránkám", "firmám", "domácnostem", "věcem", "zemím", "tunám", "vstupenkám"
+        ]
+      },
+      "locative": {
+        "endings": ["ech", "ěch", "ách", "iích"],
+        "words": [
+          "měsících", "zemích", "ulicích", "krocích", "článcích", "řádcích", "ročnících", "verzích", "stupních",
+          "mužích", "lekcích", "stanicích"
+        ]
+      },
+      "instrumental": {
+        "endings": ["ami", "emi", "ěmi", "ími", "ými"],
+        "words": [
+          "lidmi", "dětmi", "lety", "měsíci", "muži", "auty", "městy", "místy", "slovy", "okny", "eury", "procenty",
+          "patry"
+        ]
+      }
+    },
+    "notObliquePlurals": ["střech", "blech", "všech", "těch", "sami", "zemi"]
+  }
+}
