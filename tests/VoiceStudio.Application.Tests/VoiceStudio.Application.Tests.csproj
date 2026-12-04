@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\VoiceStudio.Application\VoiceStudio.Application.csproj" />
+  </ItemGroup>
+
+</Project>
