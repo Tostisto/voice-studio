@@ -1,0 +1,62 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "react", "jsx-a11y", "import", "promise", "vitest"],
+  "categories": { "correctness": "error", "suspicious": "error" },
+  "options": { "typeAware": true, "reportUnusedDisableDirectives": "error" },
+  "env": { "browser": true, "es2023": true },
+  "ignorePatterns": ["**/dist/**"],
+  "rules": {
+    "eslint/eqeqeq": "error",
+    "react/rules-of-hooks": "error",
+    "typescript/ban-ts-comment": "error",
+    "typescript/no-confusing-void-expression": ["error", { "ignoreArrowShorthand": true }],
+    "typescript/no-deprecated": "error",
+    "typescript/no-dynamic-delete": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/no-invalid-void-type": "error",
+    "typescript/no-misused-promises": "error",
+    "typescript/no-mixed-enums": "error",
+    "typescript/no-unnecessary-condition": "error",
+    "typescript/no-unsafe-argument": "error",
+    "typescript/no-unsafe-assignment": "error",
+    "typescript/no-unsafe-call": "error",
+    "typescript/no-unsafe-function-type": "error",
+    "typescript/no-unsafe-member-access": "error",
+    "typescript/no-unsafe-return": "error",
+    "typescript/only-throw-error": "error",
+    "typescript/prefer-promise-reject-errors": "error",
+    "typescript/prefer-reduce-type-parameter": "error",
+    "typescript/restrict-plus-operands": "error",
+    "typescript/return-await": "error",
+    "typescript/switch-exhaustiveness-check": "error",
+    "typescript/use-unknown-in-catch-callback-variable": "error",
+
+    "eslint/no-unused-vars": ["error", { "ignoreRestSiblings": true }],
+    "import/no-unassigned-import": ["error", { "allow": ["**/*.css"] }],
+    // Dropping files on a dialog is an extra beside its file button.
+    "jsx-a11y/no-noninteractive-element-interactions": ["error", { "handlers": ["onClick", "onMouseDown", "onMouseUp", "onKeyDown", "onKeyUp"] }],
+
+    // The JSX transform imports React itself.
+    "react/react-in-jsx-scope": "off",
+    // An effect returns a cleanup only when it has started something.
+    "typescript/consistent-return": "off",
+    // The compiler already refuses a chain that uses the result of a step that returns nothing.
+    "promise/always-return": "off",
+    // Answers of our own servers, stored values and event targets get their type where they come in.
+    "typescript/no-unsafe-type-assertion": "off",
+    "typescript/no-unnecessary-type-parameters": "off",
+    // The waveform reads its colours from CSS, so the theme is a dependency that the effect does not mention.
+    "react/exhaustive-effect-dependencies": "off",
+    // <output> and <fieldset> are for forms. These are live regions and groups of buttons.
+    "jsx-a11y/prefer-tag-over-role": "off",
+    // Only a sentence the person has just added takes the focus.
+    "jsx-a11y/no-autofocus": "off"
+  },
+  "overrides": [
+    {
+      // Safari marks the Enter that ends an IME composition only with the old key code.
+      "files": ["shared/Composer.tsx"],
+      "rules": { "typescript/no-deprecated": "off" }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+dist/
+package-lock.json
+# One rule per line keeps it readable. Prettier would make it five times longer.
+*.css
