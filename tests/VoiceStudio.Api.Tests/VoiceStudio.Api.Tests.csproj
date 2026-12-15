@@ -5,6 +5,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Include="../Shared/Agent.cs" Link="Agent.cs" />
   </ItemGroup>
 
   <ItemGroup>
