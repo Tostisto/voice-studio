@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\VoiceStudio.Domain\VoiceStudio.Domain.csproj" />
+    <ProjectReference Include="..\..\src\VoiceStudio.Application\VoiceStudio.Application.csproj" />
+    <ProjectReference Include="..\..\src\VoiceStudio.Infrastructure\VoiceStudio.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

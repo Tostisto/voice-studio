@@ -5,6 +5,7 @@ using VoiceStudio.Application.Speech;
 using VoiceStudio.Infrastructure.Audio;
 using VoiceStudio.Infrastructure.OnDevice;
 using VoiceStudio.Infrastructure.Projects;
+using VoiceStudio.Infrastructure.VoiceLab;
 
 namespace VoiceStudio.Infrastructure;
 
@@ -22,6 +23,11 @@ public static class InfrastructureServices
                 DownloadOptions.Section,
                 downloads => downloads.IsValid(),
                 "TimeLimit must be positive, Source a full web address, and every voice needs an id like en_US-name-medium or sherpa-onnx-supertonic-3 and a SHA-256 checksum")
+            .AddCheckedOptions<VoiceLabOptions>(
+                configuration,
+                VoiceLabOptions.Section,
+                lab => !string.IsNullOrWhiteSpace(lab.Directory) && lab.Address is { IsAbsoluteUri: true } && lab.TimeLimit > TimeSpan.Zero,
+                "Directory must be a folder, Address a full web address and TimeLimit positive")
             .AddCheckedOptions<ProjectStoreOptions>(
                 configuration, ProjectStoreOptions.Section, projects => !string.IsNullOrWhiteSpace(projects.Directory), "Directory must be a folder")
             .AddCheckedOptions<AudioOptions>(
@@ -29,6 +35,7 @@ public static class InfrastructureServices
             .AddSingleton<M4aEncoder>()
             .AddSingleton<ITtsEngine, SherpaPiperEngine>()
             .AddSingleton<ITtsEngine, SherpaSupertonicEngine>()
+            .AddSingleton<ITtsEngine, ClonedVoiceEngine>()
             .AddSingleton<IVoiceDownloads, VoiceDownloads>()
             .AddSingleton<IProjectStore, FileProjectStore>();
 }
