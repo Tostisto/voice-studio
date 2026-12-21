@@ -1,0 +1,4 @@
+extend = "../pyproject.toml"
+
+[lint.per-file-ignores]
+"*.py" = ["INP001", "T201"]  # standalone scripts run by the training environment

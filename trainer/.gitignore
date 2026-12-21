@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+out/
+models/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.voice
+*.onnx
+*.ckpt
+data/private/
+.env
+src/voice_lab/web/
+# Design tool notes
+.impeccable/
