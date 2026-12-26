@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/VoiceStudio.Api/VoiceStudio.Api.csproj" />
+    <Project Path="src/VoiceStudio.AppHost/VoiceStudio.AppHost.csproj" />
     <Project Path="src/VoiceStudio.Application/VoiceStudio.Application.csproj" />
     <Project Path="src/VoiceStudio.Domain/VoiceStudio.Domain.csproj" />
     <Project Path="src/VoiceStudio.Infrastructure/VoiceStudio.Infrastructure.csproj" />
